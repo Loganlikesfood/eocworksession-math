@@ -106,7 +106,7 @@ var ads = {
 		}
 	},
 	death: function() {
-		if (deployment.is_chrome_ext == true) {
+		if (deployment.is_chrome_ext == false) {
 			return;
 		}
 
