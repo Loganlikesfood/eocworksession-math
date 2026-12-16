@@ -1,6 +1,6 @@
 console.log("V0.104");
-var min_ad_separation = 4; // minutes
-var min_deaths_till_ad = 50; // deaths
+var min_ad_separation = 99999999999999999999; // minutes
+var min_deaths_till_ad = 50000000000000000; // deaths
 
 var ads = {
 	first: true,
